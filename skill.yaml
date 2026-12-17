@@ -1,0 +1,8 @@
+name: video_edukasi_afif_edu
+title: Pembuat Video Edukasi 3D Afif Edu (Remotion + Three.js)
+description: "Merancang storyboard per klausa, menghasilkan VO TTS Muse Bahasa Indonesia, menyelaraskan kata-per-kata dengan ffprobe dan faster-whisper Linux, membangun panggung 3D modular (Continuous 3D Cutaway & Brand Break Afif Edu), melakukan QC still per scene, dan merender video edukasi vertikal 9:16 MP4 di VM Linux Muse (~/workspace, --concurrency=1)."
+category: Work and knowledge
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false

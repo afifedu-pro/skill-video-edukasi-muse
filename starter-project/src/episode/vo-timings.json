@@ -1,0 +1,897 @@
+{
+  "fps": 30,
+  "audioReady": false,
+  "durationInFrames": 1972,
+  "scenes": [
+    {
+      "id": "01-hook",
+      "audioFile": "audio/vo/1.wav",
+      "audioDurationSec": 8.2,
+      "audioLeadInFrames": 3,
+      "startFrame": 0,
+      "durationInFrames": 285,
+      "beatFrames": [
+        0,
+        84,
+        162
+      ],
+      "lines": [
+        {
+          "words": [
+            {
+              "word": "Cuma",
+              "startSec": 0.1,
+              "endSec": 0.462
+            },
+            {
+              "word": "tekan",
+              "startSec": 0.462,
+              "endSec": 0.85
+            },
+            {
+              "word": "tuas",
+              "startSec": 0.85,
+              "endSec": 1.213
+            },
+            {
+              "word": "kecil",
+              "startSec": 1.213,
+              "endSec": 1.601
+            }
+          ]
+        },
+        {
+          "words": [
+            {
+              "word": "dengan",
+              "startSec": 1.601,
+              "endSec": 2.015
+            },
+            {
+              "word": "satu",
+              "startSec": 2.015,
+              "endSec": 2.377
+            },
+            {
+              "word": "tangan,",
+              "startSec": 2.377,
+              "endSec": 2.791
+            }
+          ]
+        },
+        {
+          "words": [
+            {
+              "word": "balok",
+              "startSec": 2.791,
+              "endSec": 3.18
+            },
+            {
+              "word": "baja",
+              "startSec": 3.18,
+              "endSec": 3.542
+            },
+            {
+              "word": "berat",
+              "startSec": 3.542,
+              "endSec": 3.93
+            },
+            {
+              "word": "langsung",
+              "startSec": 3.93,
+              "endSec": 4.396
+            }
+          ]
+        },
+        {
+          "words": [
+            {
+              "word": "terangkat",
+              "startSec": 4.396,
+              "endSec": 5.017
+            },
+            {
+              "word": "mulus.",
+              "startSec": 5.017,
+              "endSec": 5.405
+            }
+          ]
+        },
+        {
+          "words": [
+            {
+              "word": "Kok",
+              "startSec": 5.405,
+              "endSec": 5.612
+            },
+            {
+              "word": "bisa",
+              "startSec": 5.612,
+              "endSec": 5.974
+            },
+            {
+              "word": "gaya",
+              "startSec": 5.974,
+              "endSec": 6.337
+            },
+            {
+              "word": "kecil",
+              "startSec": 6.337,
+              "endSec": 6.725
+            }
+          ]
+        },
+        {
+          "words": [
+            {
+              "word": "berubah",
+              "startSec": 6.725,
+              "endSec": 7.294
+            },
+            {
+              "word": "sebesar",
+              "startSec": 7.294,
+              "endSec": 7.864
+            },
+            {
+              "word": "itu?",
+              "startSec": 7.864,
+              "endSec": 8.2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01b-bumper",
+      "audioFile": "audio/vo/2.wav",
+      "audioDurationSec": 4.2,
+      "audioLeadInFrames": 8,
+      "startFrame": 271,
+      "durationInFrames": 168,
+      "beatFrames": [
+        0
+      ],
+      "lines": [
+        {
+          "words": [
+            {
+              "word": "Yuk,",
+              "startSec": 0.267,
+              "endSec": 0.427
+            },
+            {
+              "word": "belajar",
+              "startSec": 0.427,
+              "endSec": 0.87
+            },
+            {
+              "word": "bareng",
+              "startSec": 0.87,
+              "endSec": 1.191
+            },
+            {
+              "word": "Afif",
+              "startSec": 1.191,
+              "endSec": 1.473
+            }
+          ]
+        },
+        {
+          "words": [
+            {
+              "word": "Edu",
+              "startSec": 1.473,
+              "endSec": 1.734
+            },
+            {
+              "word": "tentang",
+              "startSec": 1.734,
+              "endSec": 2.075
+            },
+            {
+              "word": "cara",
+              "startSec": 2.075,
+              "endSec": 2.357
+            },
+            {
+              "word": "kerja",
+              "startSec": 2.357,
+              "endSec": 2.658
+            }
+          ]
+        },
+        {
+          "words": [
+            {
+              "word": "dongkrak",
+              "startSec": 2.658,
+              "endSec": 3.02
+            },
+            {
+              "word": "hidrolik",
+              "startSec": 3.02,
+              "endSec": 3.482
+            },
+            {
+              "word": "dan",
+              "startSec": 3.482,
+              "endSec": 3.643
+            },
+            {
+              "word": "pelipat",
+              "startSec": 3.643,
+              "endSec": 4.085
+            }
+          ]
+        },
+        {
+          "words": [
+            {
+              "word": "gaya!",
+              "startSec": 4.085,
+              "endSec": 4.367
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02-mekanisme",
+      "audioFile": "audio/vo/3.wav",
+      "audioDurationSec": 19.667,
+      "audioLeadInFrames": 4,
+      "startFrame": 425,
+      "durationInFrames": 630,
+      "beatFrames": [
+        0,
+        184,
+        294,
+        418
+      ],
+      "lines": [
+        {
+          "words": [
+            {
+              "word": "Banyak",
+              "startSec": 0.133,
+              "endSec": 0.592
+            },
+            {
+              "word": "yang",
+              "startSec": 0.592,
+              "endSec": 0.851
+            },
+            {
+              "word": "mengira",
+              "startSec": 0.851,
+              "endSec": 1.482
+            },
+            {
+              "word": "cairan",
+              "startSec": 1.482,
+              "endSec": 2.084
+            }
+          ]
+        },
+        {
+          "words": [
+            {
+              "word": "di",
+              "startSec": 2.084,
+              "endSec": 2.285
+            },
+            {
+              "word": "dalam",
+              "startSec": 2.285,
+              "endSec": 2.715
+            },
+            {
+              "word": "tabung",
+              "startSec": 2.715,
+              "endSec": 3.174
+            },
+            {
+              "word": "menciptakan",
+              "startSec": 3.174,
+              "endSec": 4.064
+            }
+          ]
+        },
+        {
+          "words": [
+            {
+              "word": "energi",
+              "startSec": 4.064,
+              "endSec": 4.666
+            },
+            {
+              "word": "baru,",
+              "startSec": 4.666,
+              "endSec": 5.068
+            }
+          ]
+        },
+        {
+          "words": [
+            {
+              "word": "padahal",
+              "startSec": 5.068,
+              "endSec": 5.699
+            },
+            {
+              "word": "tidak.",
+              "startSec": 5.699,
+              "endSec": 6.13
+            }
+          ]
+        },
+        {
+          "words": [
+            {
+              "word": "Saat",
+              "startSec": 6.13,
+              "endSec": 6.531
+            },
+            {
+              "word": "dinding",
+              "startSec": 6.531,
+              "endSec": 7.019
+            },
+            {
+              "word": "silinder",
+              "startSec": 7.019,
+              "endSec": 7.679
+            },
+            {
+              "word": "kita",
+              "startSec": 7.679,
+              "endSec": 8.08
+            }
+          ]
+        },
+        {
+          "words": [
+            {
+              "word": "buka",
+              "startSec": 8.08,
+              "endSec": 8.482
+            },
+            {
+              "word": "secara",
+              "startSec": 8.482,
+              "endSec": 9.085
+            },
+            {
+              "word": "transparan,",
+              "startSec": 9.085,
+              "endSec": 9.802
+            }
+          ]
+        },
+        {
+          "words": [
+            {
+              "word": "fluida",
+              "startSec": 9.802,
+              "endSec": 10.404
+            },
+            {
+              "word": "meneruskan",
+              "startSec": 10.404,
+              "endSec": 11.265
+            },
+            {
+              "word": "tekanan",
+              "startSec": 11.265,
+              "endSec": 11.896
+            },
+            {
+              "word": "sama",
+              "startSec": 11.896,
+              "endSec": 12.298
+            }
+          ]
+        },
+        {
+          "words": [
+            {
+              "word": "besar",
+              "startSec": 12.298,
+              "endSec": 12.728
+            },
+            {
+              "word": "ke",
+              "startSec": 12.728,
+              "endSec": 12.929
+            },
+            {
+              "word": "segala",
+              "startSec": 12.929,
+              "endSec": 13.532
+            },
+            {
+              "word": "arah.",
+              "startSec": 13.532,
+              "endSec": 13.933
+            }
+          ]
+        },
+        {
+          "words": [
+            {
+              "word": "Karena",
+              "startSec": 13.933,
+              "endSec": 14.536
+            },
+            {
+              "word": "penampang",
+              "startSec": 14.536,
+              "endSec": 15.224
+            },
+            {
+              "word": "kanan",
+              "startSec": 15.224,
+              "endSec": 15.655
+            },
+            {
+              "word": "jauh",
+              "startSec": 15.655,
+              "endSec": 16.056
+            }
+          ]
+        },
+        {
+          "words": [
+            {
+              "word": "lebih",
+              "startSec": 16.056,
+              "endSec": 16.487
+            },
+            {
+              "word": "luas,",
+              "startSec": 16.487,
+              "endSec": 16.888
+            }
+          ]
+        },
+        {
+          "words": [
+            {
+              "word": "dorongan",
+              "startSec": 16.888,
+              "endSec": 17.548
+            },
+            {
+              "word": "totalnya",
+              "startSec": 17.548,
+              "endSec": 18.208
+            },
+            {
+              "word": "ikut",
+              "startSec": 18.208,
+              "endSec": 18.61
+            },
+            {
+              "word": "berlipat",
+              "startSec": 18.61,
+              "endSec": 19.27
+            }
+          ]
+        },
+        {
+          "words": [
+            {
+              "word": "ganda.",
+              "startSec": 19.27,
+              "endSec": 19.7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03-hitung",
+      "audioFile": "audio/vo/4.wav",
+      "audioDurationSec": 17.667,
+      "audioLeadInFrames": 4,
+      "startFrame": 1041,
+      "durationInFrames": 570,
+      "beatFrames": [
+        0,
+        199,
+        321
+      ],
+      "lines": [
+        {
+          "words": [
+            {
+              "word": "Mari",
+              "startSec": 0.133,
+              "endSec": 0.5
+            },
+            {
+              "word": "hitung",
+              "startSec": 0.5,
+              "endSec": 0.919
+            },
+            {
+              "word": "contoh",
+              "startSec": 0.919,
+              "endSec": 1.338
+            },
+            {
+              "word": "nyatanya.",
+              "startSec": 1.338,
+              "endSec": 1.94
+            }
+          ]
+        },
+        {
+          "words": [
+            {
+              "word": "Piston",
+              "startSec": 1.94,
+              "endSec": 2.359
+            },
+            {
+              "word": "kecil",
+              "startSec": 2.359,
+              "endSec": 2.751
+            },
+            {
+              "word": "luasnya",
+              "startSec": 2.751,
+              "endSec": 3.327
+            },
+            {
+              "word": "lima",
+              "startSec": 3.327,
+              "endSec": 3.694
+            }
+          ]
+        },
+        {
+          "words": [
+            {
+              "word": "sentimeter",
+              "startSec": 3.694,
+              "endSec": 4.479
+            },
+            {
+              "word": "persegi",
+              "startSec": 4.479,
+              "endSec": 5.055
+            },
+            {
+              "word": "ditekan",
+              "startSec": 5.055,
+              "endSec": 5.631
+            },
+            {
+              "word": "seratus",
+              "startSec": 5.631,
+              "endSec": 6.207
+            }
+          ]
+        },
+        {
+          "words": [
+            {
+              "word": "newton.",
+              "startSec": 6.207,
+              "endSec": 6.626
+            },
+            {
+              "word": "Tekanannya",
+              "startSec": 6.626,
+              "endSec": 7.411
+            },
+            {
+              "word": "menjadi",
+              "startSec": 7.411,
+              "endSec": 7.987
+            },
+            {
+              "word": "dua",
+              "startSec": 7.987,
+              "endSec": 8.328
+            }
+          ]
+        },
+        {
+          "words": [
+            {
+              "word": "puluh",
+              "startSec": 8.328,
+              "endSec": 8.72
+            },
+            {
+              "word": "newton",
+              "startSec": 8.72,
+              "endSec": 9.139
+            },
+            {
+              "word": "per",
+              "startSec": 9.139,
+              "endSec": 9.349
+            },
+            {
+              "word": "sentimeter",
+              "startSec": 9.349,
+              "endSec": 10.134
+            }
+          ]
+        },
+        {
+          "words": [
+            {
+              "word": "persegi.",
+              "startSec": 10.134,
+              "endSec": 10.71
+            },
+            {
+              "word": "Pada",
+              "startSec": 10.71,
+              "endSec": 11.077
+            },
+            {
+              "word": "piston",
+              "startSec": 11.077,
+              "endSec": 11.495
+            },
+            {
+              "word": "besar",
+              "startSec": 11.495,
+              "endSec": 11.888
+            }
+          ]
+        },
+        {
+          "words": [
+            {
+              "word": "seluas",
+              "startSec": 11.888,
+              "endSec": 12.438
+            },
+            {
+              "word": "lima",
+              "startSec": 12.438,
+              "endSec": 12.804
+            },
+            {
+              "word": "puluh",
+              "startSec": 12.804,
+              "endSec": 13.197
+            },
+            {
+              "word": "sentimeter",
+              "startSec": 13.197,
+              "endSec": 13.982
+            }
+          ]
+        },
+        {
+          "words": [
+            {
+              "word": "persegi,",
+              "startSec": 13.982,
+              "endSec": 14.558
+            },
+            {
+              "word": "gaya",
+              "startSec": 14.558,
+              "endSec": 14.925
+            },
+            {
+              "word": "angkatnya",
+              "startSec": 14.925,
+              "endSec": 15.553
+            },
+            {
+              "word": "melonjak",
+              "startSec": 15.553,
+              "endSec": 16.155
+            }
+          ]
+        },
+        {
+          "words": [
+            {
+              "word": "menjadi",
+              "startSec": 16.155,
+              "endSec": 16.731
+            },
+            {
+              "word": "seribu",
+              "startSec": 16.731,
+              "endSec": 17.281
+            },
+            {
+              "word": "newton.",
+              "startSec": 17.281,
+              "endSec": 17.7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04-kuis",
+      "audioFile": "audio/vo/5.wav",
+      "audioDurationSec": 9.967,
+      "audioLeadInFrames": 4,
+      "startFrame": 1597,
+      "durationInFrames": 375,
+      "beatFrames": [
+        0,
+        58,
+        242
+      ],
+      "lines": [
+        {
+          "words": [
+            {
+              "word": "Sekarang",
+              "startSec": 0.133,
+              "endSec": 0.641
+            },
+            {
+              "word": "giliran",
+              "startSec": 0.641,
+              "endSec": 1.127
+            },
+            {
+              "word": "kamu",
+              "startSec": 1.127,
+              "endSec": 1.436
+            },
+            {
+              "word": "menebak.",
+              "startSec": 1.436,
+              "endSec": 1.921
+            }
+          ]
+        },
+        {
+          "words": [
+            {
+              "word": "Kalau",
+              "startSec": 1.921,
+              "endSec": 2.363
+            },
+            {
+              "word": "gaya",
+              "startSec": 2.363,
+              "endSec": 2.672
+            },
+            {
+              "word": "angkatnya",
+              "startSec": 2.672,
+              "endSec": 3.201
+            },
+            {
+              "word": "naik",
+              "startSec": 3.201,
+              "endSec": 3.511
+            }
+          ]
+        },
+        {
+          "words": [
+            {
+              "word": "sepuluh",
+              "startSec": 3.511,
+              "endSec": 3.996
+            },
+            {
+              "word": "kali",
+              "startSec": 3.996,
+              "endSec": 4.305
+            },
+            {
+              "word": "lipat,",
+              "startSec": 4.305,
+              "endSec": 4.636
+            }
+          ]
+        },
+        {
+          "words": [
+            {
+              "word": "jarak",
+              "startSec": 4.636,
+              "endSec": 4.967
+            },
+            {
+              "word": "naik",
+              "startSec": 4.967,
+              "endSec": 5.276
+            },
+            {
+              "word": "piston",
+              "startSec": 5.276,
+              "endSec": 5.63
+            },
+            {
+              "word": "besar",
+              "startSec": 5.63,
+              "endSec": 5.961
+            }
+          ]
+        },
+        {
+          "words": [
+            {
+              "word": "lebih",
+              "startSec": 5.961,
+              "endSec": 6.292
+            },
+            {
+              "word": "jauh",
+              "startSec": 6.292,
+              "endSec": 6.601
+            },
+            {
+              "word": "atau",
+              "startSec": 6.601,
+              "endSec": 7.02
+            },
+            {
+              "word": "justru",
+              "startSec": 7.02,
+              "endSec": 7.373
+            }
+          ]
+        },
+        {
+          "words": [
+            {
+              "word": "lebih",
+              "startSec": 7.373,
+              "endSec": 7.704
+            },
+            {
+              "word": "pendek?",
+              "startSec": 7.704,
+              "endSec": 8.058
+            }
+          ]
+        },
+        {
+          "words": [
+            {
+              "word": "Tulis",
+              "startSec": 8.058,
+              "endSec": 8.389
+            },
+            {
+              "word": "alasanmu",
+              "startSec": 8.389,
+              "endSec": 9.007
+            },
+            {
+              "word": "di",
+              "startSec": 9.007,
+              "endSec": 9.161
+            },
+            {
+              "word": "kolom",
+              "startSec": 9.161,
+              "endSec": 9.492
+            }
+          ]
+        },
+        {
+          "words": [
+            {
+              "word": "komentar!",
+              "startSec": 9.492,
+              "endSec": 10.0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

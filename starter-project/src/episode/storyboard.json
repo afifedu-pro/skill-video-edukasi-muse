@@ -1,0 +1,153 @@
+{
+  "$schema_note": "Contoh storyboard modular per klausa untuk VM Linux Muse. Gabungan beats[].voCue pada tiap scene wajib identik dengan narration.",
+  "meta": {
+    "episodeId": "ep-starter-hidrolik",
+    "compositionId": "AfifEduEpisode",
+    "title": "Satu Tangan Mengangkat Beban Ratusan Kilogram?",
+    "series": "Afif Edu",
+    "topic": "Tekanan Fluida · Prinsip Hidrolik",
+    "aspectRatio": "9:16",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "transitionFrames": 14,
+    "durationInFrames": 2160
+  },
+  "brand": {
+    "topicCardTitle": "Rahasia Dongkrak Hidrolik",
+    "topicChips": [
+      "Tekanan Sama",
+      "Luas Penampang",
+      "Lipat Gaya"
+    ]
+  },
+  "audio": {
+    "bgmFile": "audio/bgm-editorial.wav",
+    "bgmVolume": 0.12
+  },
+  "scenes": [
+    {
+      "id": "01-hook",
+      "role": "hook",
+      "title": "Dorongan kecil mengangkat beban berat",
+      "durationSec": 9.5,
+      "audioFile": "audio/vo/1.wav",
+      "narration": "Cuma tekan tuas kecil dengan satu tangan, balok baja berat langsung terangkat mulus. Kok bisa gaya kecil berubah sebesar itu?",
+      "beats": [
+        {
+          "voCue": "Cuma tekan tuas kecil dengan satu tangan,",
+          "visual": "Tangan faceless menekan piston sempit di sisi kiri meja bengkel."
+        },
+        {
+          "voCue": "balok baja berat langsung terangkat mulus.",
+          "visual": "Piston lebar di sisi kanan naik stabil mengangkat balok baja."
+        },
+        {
+          "voCue": "Kok bisa gaya kecil berubah sebesar itu?",
+          "visual": "Kamera mendekat ke tabung penghubung bertekanan."
+        }
+      ],
+      "sfx": [
+        { "atSec": 0.4, "file": "audio/sfx-pop.wav", "volume": 0.28 }
+      ]
+    },
+    {
+      "id": "01b-bumper",
+      "role": "brand-break",
+      "title": "Rahasia Dongkrak Hidrolik",
+      "durationSec": 5.6,
+      "audioFile": "audio/vo/2.wav",
+      "narration": "Yuk, belajar bareng Afif Edu tentang cara kerja dongkrak hidrolik dan pelipat gaya!",
+      "beats": [
+        {
+          "voCue": "Yuk, belajar bareng Afif Edu tentang cara kerja dongkrak hidrolik dan pelipat gaya!",
+          "visual": "Logo ae meluncur dari pill kanan atas ke tengah layar dengan tiga chip ringkasan."
+        }
+      ],
+      "sfx": [
+        { "atSec": 0.2, "file": "audio/sfx-whoosh.wav", "volume": 0.26 },
+        { "atSec": 1.5, "file": "audio/sfx-chime.wav", "volume": 0.30 }
+      ]
+    },
+    {
+      "id": "02-mekanisme",
+      "role": "core-concept",
+      "title": "Tekanan diteruskan sama besar",
+      "durationSec": 21.0,
+      "audioFile": "audio/vo/3.wav",
+      "narration": "Banyak yang mengira cairan di dalam tabung menciptakan energi baru, padahal tidak. Saat dinding silinder kita buka secara transparan, fluida meneruskan tekanan sama besar ke segala arah. Karena penampang kanan jauh lebih luas, dorongan totalnya ikut berlipat ganda.",
+      "beats": [
+        {
+          "voCue": "Banyak yang mengira cairan di dalam tabung menciptakan energi baru, padahal tidak.",
+          "visual": "Scan-wipe ke Studio Blueprint #08162B; badge MITOS tercoret lalu berubah menjadi FAKTA."
+        },
+        {
+          "voCue": "Saat dinding silinder kita buka secara transparan,",
+          "visual": "Cangkang silinder bermorfing Opaque ke X-Ray kaca memperlihatkan oli hidrolik biru."
+        },
+        {
+          "voCue": "fluida meneruskan tekanan sama besar ke segala arah.",
+          "visual": "Panah tekanan mengalir dari silinder sempit melalui pipa bawah menuju silinder lebar."
+        },
+        {
+          "voCue": "Karena penampang kanan jauh lebih luas, dorongan totalnya ikut berlipat ganda.",
+          "visual": "Kamera menyorot perbandingan luas penampang kiri dan kanan saat beban naik."
+        }
+      ],
+      "sfx": [
+        { "atSec": 0.3, "file": "audio/sfx-whoosh.wav", "volume": 0.24 },
+        { "atSec": 7.0, "file": "audio/sfx-pop.wav", "volume": 0.26 }
+      ]
+    },
+    {
+      "id": "03-hitung",
+      "role": "worked-example",
+      "title": "Hitung cepat lipatan gaya",
+      "durationSec": 19.0,
+      "audioFile": "audio/vo/4.wav",
+      "narration": "Mari hitung contoh nyatanya. Piston kecil luasnya lima sentimeter persegi ditekan seratus newton. Tekanannya menjadi dua puluh newton per sentimeter persegi. Pada piston besar seluas lima puluh sentimeter persegi, gaya angkatnya melonjak menjadi seribu newton.",
+      "beats": [
+        {
+          "voCue": "Mari hitung contoh nyatanya. Piston kecil luasnya lima sentimeter persegi ditekan seratus newton.",
+          "visual": "Dongkrak hidrolik di sisi kiri layar dengan kartu langkah 1 biru."
+        },
+        {
+          "voCue": "Tekanannya menjadi dua puluh newton per sentimeter persegi.",
+          "visual": "Langkah 2 oranye menampilkan pembagian gaya dengan luas penampang kecil."
+        },
+        {
+          "voCue": "Pada piston besar seluas lima puluh sentimeter persegi, gaya angkatnya melonjak menjadi seribu newton.",
+          "visual": "Langkah 3 hijau menampilkan perkalian tekanan dengan luas besar menghasilkan 1.000 N."
+        }
+      ],
+      "sfx": [
+        { "atSec": 12.5, "file": "audio/sfx-chime.wav", "volume": 0.28 }
+      ]
+    },
+    {
+      "id": "04-kuis",
+      "role": "summary-cta",
+      "title": "Berapa jauh piston bergerak?",
+      "durationSec": 12.5,
+      "audioFile": "audio/vo/5.wav",
+      "narration": "Sekarang giliran kamu menebak. Kalau gaya angkatnya naik sepuluh kali lipat, jarak naik piston besar lebih jauh atau justru lebih pendek? Tulis alasanmu di kolom komentar!",
+      "beats": [
+        {
+          "voCue": "Sekarang giliran kamu menebak.",
+          "visual": "Kembali ke meja bengkel nyata dengan tampilan kedua piston."
+        },
+        {
+          "voCue": "Kalau gaya angkatnya naik sepuluh kali lipat, jarak naik piston besar lebih jauh atau justru lebih pendek?",
+          "visual": "Dua kartu pilihan muncul di atas silinder tanpa membocorkan jawaban."
+        },
+        {
+          "voCue": "Tulis alasanmu di kolom komentar!",
+          "visual": "Tahan ajakan komentar bersama pill Afif Edu hingga fade-out."
+        }
+      ],
+      "sfx": [
+        { "atSec": 2.0, "file": "audio/sfx-pop.wav", "volume": 0.26 }
+      ]
+    }
+  ]
+}

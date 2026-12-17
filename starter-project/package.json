@@ -1,0 +1,27 @@
+{
+  "name": "afif-edu-episode-muse",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Starter project minimal Remotion + Three.js untuk episode video edukasi Afif Edu di VM Linux Muse",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "still": "remotion still AfifEduEpisode out/qc-sample.png --frame=60 --concurrency=1 --gl=angle",
+    "render": "remotion render AfifEduEpisode out/afif-edu-episode.mp4 --concurrency=1 --codec=h264 --crf=18 --pixel-format=yuv420p --gl=angle"
+  },
+  "dependencies": {
+    "@react-three/drei": "10.7.9",
+    "@react-three/fiber": "9.8.2",
+    "@remotion/cli": "4.0.545",
+    "@remotion/three": "4.0.545",
+    "@remotion/transitions": "4.0.545",
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
+    "remotion": "4.0.545",
+    "three": "0.187.0"
+  },
+  "devDependencies": {
+    "@types/react": "19.1.2",
+    "@types/three": "0.187.0",
+    "typescript": "5.8.3"
+  }
+}
